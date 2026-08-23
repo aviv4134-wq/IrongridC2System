@@ -1,1 +1,4 @@
-<Solution />
+<Solution>
+  <Project Path="Consumer/Consumer.csproj" />
+  <Project Path="Producer/Producer.csproj" />
+</Solution>
