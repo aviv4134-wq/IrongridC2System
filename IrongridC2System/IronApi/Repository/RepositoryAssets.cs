@@ -16,11 +16,27 @@ namespace IronApi.Repository
 
 
 
-        public async Task<Asset?> GetAssetByIdAsync(int id)
+        public async Task<assetsAssetsLiveRespond?> GetAssetByIdAsync(int id)
         {
            var asset  = await _context.Assets.FirstOrDefaultAsync(a => a.Id == id);
+            if (asset == null) return null;
 
-           return asset;
+
+            
+           var result  = 
+                new assetsAssetsLiveRespond
+            {
+                Id = asset.Id,
+                AssetSerial = asset.AssetSerial,
+                Type = asset.Type,
+                UnitId = asset.UnitId,
+                LastUpdate = asset.AssetLiveStatus?.LastUpdate,
+                RawValue = asset.AssetLiveStatus?.RawValue,
+                IsVerified = asset. AssetLiveStatus?.IsVerified,
+                ProcessedStatus = asset.AssetLiveStatus?.ProcessedStatus
+            };
+
+            return result;
 
         }
 
@@ -49,6 +65,18 @@ namespace IronApi.Repository
            
             return true;
 
+        }
+
+        public async Task<bool> DeleteByIdAsync(int id)
+        {
+            var asset = await _context.Assets.FirstOrDefaultAsync(a => a.Id == id);
+
+            if (asset == null) return false;
+
+             _context.Assets.Remove(asset);
+
+            await _context.SaveChangesAsync();
+            return true;
         }
     }
 }

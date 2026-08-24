@@ -5,9 +5,11 @@ namespace IronApi.Repository
 {
     public interface IAssets
     {
-        public Task<Asset?> GetAssetByIdAsync(int id);
+        public Task<assetsAssetsLiveRespond?> GetAssetByIdAsync(int id);
 
         public Task<bool> UpdateAssetAsync(int id, AssetUpdateRequset updateAsset);
+
+        public Task<bool> DeleteByIdAsync(int id);
         
     }
 }
