@@ -22,6 +22,9 @@ builder.Services.AddDbContext<IronGridApplication>(options =>
     options.UseMySql(connectionString, ServerVersion.AutoDetect(connectionString)));
 
 builder.Services.AddScoped<IAssets, RepositoryAssets>();
+builder.Services.AddScoped<IUnits, RepositoryUnits>();
+
+builder.Services.AddScoped<IAssetsLIve, RepositoryLiveAssets>();
 
 
 
