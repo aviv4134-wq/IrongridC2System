@@ -11,7 +11,7 @@ namespace Consumer.Models
     {
         [Key]
         [Required]
-        public int AssetId { get; set; }
+        public int Id { get; set; }
 
         public int UnitId { get; set; }
 
@@ -20,7 +20,7 @@ namespace Consumer.Models
         [Required]
         public string AssetSerial { get; set; }
 
-        public string AssetType { get; set; } = "GenericAsset";
+        public string Type { get; set; } = "GenericAsset";
 
         public AssetLiveStatus AssetLiveStatus { get; set; }
     }
