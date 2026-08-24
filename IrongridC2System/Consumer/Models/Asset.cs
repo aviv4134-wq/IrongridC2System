@@ -22,6 +22,6 @@ namespace Consumer.Models
 
         public string Type { get; set; } = "GenericAsset";
 
-        public AssetLiveStatus AssetLiveStatus { get; set; }
+        public AssetLiveStatus? AssetLiveStatus { get; set; }
     }
 }
