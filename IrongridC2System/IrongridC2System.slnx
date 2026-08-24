@@ -1,6 +1,5 @@
 <Solution>
   <Project Path="Consumer/Consumer.csproj" />
   <Project Path="IronApi/IronApi.csproj" Id="7feec1e8-21aa-4738-9892-45c9516a1a09" />
-  <Project Path="Ironapinew/Ironapinew.csproj" Id="d0ddc9e7-870d-473f-a63f-cb71ae64c6e2" />
   <Project Path="Producer/Producer.csproj" />
 </Solution>
