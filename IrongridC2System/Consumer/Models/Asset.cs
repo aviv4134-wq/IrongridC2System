@@ -15,9 +15,13 @@ namespace Consumer.Models
 
         public int UnitId { get; set; }
 
+        public Unit unit { get; set; }
+
         [Required]
         public string AssetSerial { get; set; }
 
         public string AssetType { get; set; } = "GenericAsset";
+
+        public AssetLiveStatus AssetLiveStatus { get; set; }
     }
 }

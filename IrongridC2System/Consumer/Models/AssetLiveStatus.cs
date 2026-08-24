@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Consumer.Models;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.Linq;
@@ -11,6 +12,8 @@ namespace Consumer
     {
         [Key]
         public int AssetId { get; set; }
+
+        public Asset asset { get; set; }
 
         [AllowedValues("UAV" , "PerimeterSensor")]
         public string AssetType { get; set; }
